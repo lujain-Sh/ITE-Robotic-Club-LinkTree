@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>ITE Robotic Club</title>
+
+  <link rel="stylesheet"
+  href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"/>
+
+  <style>
+
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      font-family: "Georgia", serif;
+    }
+
+    body{
+      min-height:100vh;
+      display:flex;
+      justify-content:center;
+      background:linear-gradient(to bottom,#2c6aa3 0%, #001c88 100%);
+      color:white;
+      overflow-x:hidden;
+    }
+
+    .page{
+      width:100%;
+      max-width:520px;
+      padding:25px 18px 40px;
+      text-align:center;
+    }
+
+    .profile-img{
+      width:105px;
+      height:105px;
+      border-radius:50%;
+      object-fit:cover;
+      border:3px solid rgba(255,255,255,0.2);
+      margin-bottom:18px;
+    }
+
+    h1{
+      font-size:34px;
+      font-weight:500;
+      margin-bottom:8px;
+    }
+
+    .desc{
+      font-size:15px;
+      line-height:1.7;
+      margin-bottom:22px;
+      opacity:0.95;
+    }
+
+    .socials{
+      display:flex;
+      justify-content:center;
+      gap:22px;
+      margin-bottom:28px;
+    }
+
+    .socials a{
+      color:white;
+      font-size:30px;
+      transition:0.25s;
+    }
+
+    .socials a:hover{
+      transform:scale(1.12);
+    }
+
+    .link-card{
+      width:100%;
+      background:#a8c9ea;
+      border-radius:16px;
+      margin-bottom:15px;
+      text-decoration:none;
+      color:black;
+
+      display:flex;
+      align-items:center;
+      justify-content:space-between;
+
+      padding:14px 18px;
+
+      transition:0.25s;
+      box-shadow:0 4px 10px rgba(0,0,0,0.15);
+    }
+
+    .link-card:hover{
+      transform:translateY(-2px);
+      background:#bdd7f0;
+    }
+
+    .left{
+      display:flex;
+      align-items:center;
+      gap:16px;
+    }
+
+    .left img{
+      width:42px;
+      height:42px;
+      border-radius:12px;
+      object-fit:cover;
+    }
+
+    .link-title{
+      font-size:22px;
+      font-weight:500;
+    }
+
+    .dots{
+      font-size:22px;
+      opacity:0.7;
+    }
+
+    @media(max-width:600px){
+
+      h1{
+        font-size:28px;
+      }
+
+      .desc{
+        font-size:14px;
+      }
+
+      .link-title{
+        font-size:19px;
+      }
+
+    }
+
+  </style>
+</head>
+
+<body>
+
+  <div class="page">
+
+    <!-- Logo -->
+
+    <!-- put logo.jpg beside index.html -->
+    <img
+      class="profile-img"
+      src="pics/logo.jpg"
+    >
+
+    <!-- Username -->
+
+    <h1>@ITE_Robotic_Club</h1>
+
+    <!-- Description -->
+
+    <div class="desc">
+      نادي الروبوتية في كلية الهندسة المعلوماتية
+      في جامعة دمشق - سوريا
+    </div>
+
+    <!-- Social Icons -->
+
+    <div class="socials">
+
+      <a href="https://www.instagram.com/ite_robotics" target="_blank">
+        <i class="fab fa-instagram"></i>
+      </a>
+
+      <a href="https://www.facebook.com/ite.robotics.club" target="_blank">
+        <i class="fab fa-facebook"></i>
+      </a>
+
+      <a href="https://t.me/ITE_RC" target="_blank">
+        <i class="fab fa-telegram"></i>
+      </a>
+
+    </div>
+
+    <!-- Instagram -->
+
+    <a class="link-card"
+    href="https://www.instagram.com/ite_robotics"
+    target="_blank">
+
+      <div class="left">
+
+        <!-- put instagram.png in pics folder -->
+        <img src="pics/instagram.png">
+
+        <div class="link-title">
+          Instagram
+        </div>
+
+      </div>
+
+      <div class="dots">⋮</div>
+
+    </a>
+
+    <!-- Facebook -->
+
+    <a class="link-card"
+    href="https://www.facebook.com/ite.robotics.club"
+    target="_blank">
+
+      <div class="left">
+
+        <!-- put facebook.png in pics folder -->
+        <img src="pics/facebook.png">
+
+        <div class="link-title">
+          Facebook
+        </div>
+
+      </div>
+
+      <div class="dots">⋮</div>
+
+    </a>
+
+    <!-- Telegram Group -->
+
+    <a class="link-card"
+    href="https://t.me/ITE_RC"
+    target="_blank">
+
+      <div class="left">
+
+        <!-- put telegram.png in pics folder -->
+        <img src="pics/telegram.png">
+
+        <div class="link-title">
+          Telegram Group
+        </div>
+
+      </div>
+
+      <div class="dots">⋮</div>
+
+    </a>
+
+    <!-- Telegram Username -->
+
+    <a class="link-card"
+    href="http://t.me/ITE_Robotic"
+    target="_blank">
+
+      <div class="left">
+
+        <!-- put telegram.png in pics folder -->
+        <img src="pics/telegram.png">
+
+        <div class="link-title">
+          ITE_Robotic
+        </div>
+
+      </div>
+
+      <div class="dots">⋮</div>
+
+    </a>
+
+  </div>
+
+</body>
+</html>
